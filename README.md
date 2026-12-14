@@ -37,7 +37,11 @@
 
 ## 安装
 
-### 方式一：直接构建（需要 macOS 11+ 与 Xcode 命令行工具）
+### 方式一：下载已构建版本（推荐）
+
+从 [Releases](https://github.com/guoymai/cache-sweeper/releases) 下载最新的 `CacheSweeper-<版本>.zip`，解压后把 `Cache Sweeper.app` 拖到「应用程序」目录即可。
+
+### 方式二：从源码构建（需要 macOS 11+ 与 Xcode 命令行工具）
 
 ```bash
 git clone <your-repo-url>
@@ -54,7 +58,7 @@ cp -R "build/Cache Sweeper.app" /Applications/
 
 应用为 ad-hoc 签名（`codesign --sign -`）。首次打开若被 Gatekeeper 拦截，可在「访达 → 应用程序」中右键 → 打开。
 
-### 方式二：从源码重新生成图标（可选）
+### 附：从源码重新生成图标（可选）
 
 `AppIcon.icns` 已包含在仓库中。`make_icon.swift` 用原生 Core Graphics 绘制图标，如需修改后重新生成：
 

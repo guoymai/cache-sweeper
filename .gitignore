@@ -4,8 +4,9 @@
 .LSOverride
 ._*
 
-# 构建产物（由 build.sh 生成，不入库）
+# 构建产物（由 build.sh 生成，不入库；发布包见 GitHub Releases）
 build/
+dist/
 
 # Swift / Xcode 临时文件
 *.xcodeproj/xcuserdata/
